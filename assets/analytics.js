@@ -51,7 +51,7 @@
   panel.className = 'analytics-banner';
   panel.setAttribute('aria-labelledby','analytics-title');
   panel.hidden = true;
-  panel.innerHTML = '<div class="analytics-copy"><h2 id="analytics-title">A small question about cookies.</h2><p>May we use Google Analytics to understand visits and improve the site? Analytics cookies are optional. Both quizzes work without them. <a href="/privacy/">Privacy &amp; analytics</a></p></div><div class="analytics-actions"><button type="button" data-consent="rejected">Reject analytics</button><button type="button" data-consent="accepted">Accept analytics</button><button type="button" data-consent="close" hidden>Close</button></div>';
+  panel.innerHTML = '<div class="analytics-copy"><h2 id="analytics-title">A small question about cookies.</h2><p>May we use Google Analytics to understand visits and improve the site? Analytics cookies are optional. All quizzes work without them. <a href="/privacy/">Privacy &amp; analytics</a></p></div><div class="analytics-actions"><button type="button" data-consent="rejected">Reject analytics</button><button type="button" data-consent="accepted">Accept analytics</button><button type="button" data-consent="close" hidden>Close</button></div>';
   document.body.appendChild(panel);
   const close = panel.querySelector('[data-consent="close"]');
   function openSettings(focus) {
